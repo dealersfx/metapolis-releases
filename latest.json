@@ -1,11 +1,11 @@
 {
   "signed": {
     "schema": 1,
-    "version": "1.0.2",
-    "installer_url": "https://github.com/dealersfx/metapolis-releases/releases/download/v1.0.2/METApolis_Photo_Lab_v1.0.2_Setup.exe",
-    "sha256": "8e3e7dd95d9c5bb88e7b729d778ec7bb58fe7e57e987f2ed94f26024243b1a40",
-    "size": 72569457,
-    "notes": "Library: named and archived Working Sets, enlarged previews, golden clickable stars, and stable browsing. Develop: visible editable numeric adjustments, synchronized sliders, and Undo/Redo."
+    "version": "1.0.3",
+    "installer_url": "https://github.com/dealersfx/metapolis-releases/releases/download/v1.0.3/METApolis_Photo_Lab_v1.0.3_Setup.exe",
+    "sha256": "3b80b6d70856019a923b5d158b66892fb2952cf246043ea76f16f52c832600f8",
+    "size": 72710335,
+    "notes": "Time-lapse Studio: keyframes, deflicker, optional music, seekable preview, CPU-first video export with optional hardware encoding, frame interpolation, RAM-aware processing and optional SSD decode cache. Library thumbnail fixes and integrated English/Greek manuals. Video tools are installed separately."
   },
-  "signature": "Tan1QaQDx6Z3ubfJFVqOcdoj66lDDCqUnX+kxgFS51fMYFzCaHuRI4WDS8reqM/49YAWQJC2/WMx9PILKi2pBA=="
+  "signature": "XD0WcFhiWPlKw3Sd4Pu4yaAdL31UOPyBs8MwSYExtiO1/iB55XxijkcNai+vahXuzL8A9O3nO77LsS1r1bc2Cw=="
 }
