@@ -1,11 +1,11 @@
 {
   "signed": {
     "schema": 1,
-    "version": "1.0.3",
-    "installer_url": "https://github.com/dealersfx/metapolis-releases/releases/download/v1.0.3/METApolis_Photo_Lab_v1.0.3_Setup.exe",
-    "sha256": "3b80b6d70856019a923b5d158b66892fb2952cf246043ea76f16f52c832600f8",
-    "size": 72710335,
-    "notes": "Time-lapse Studio: keyframes, deflicker, optional music, seekable preview, CPU-first video export with optional hardware encoding, frame interpolation, RAM-aware processing and optional SSD decode cache. Library thumbnail fixes and integrated English/Greek manuals. Video tools are installed separately."
+    "version": "1.0.4",
+    "installer_url": "https://github.com/dealersfx/metapolis-releases/releases/download/v1.0.4/METApolis_Photo_Lab_v1.0.4_Setup.exe",
+    "sha256": "8e72bb907f864397a8aa2e56d47ec08e8383b6c79e1bfeb1268ed8a913cc502a",
+    "size": 171254571,
+    "notes": "Optional local AI Subject and Background masks, Background Cutout and transparent PNG export. Packaged CPU AI worker without separate Python installation. Optional model downloaded from upstream on request. Improved manual mask and layer workflows; Library, Develop, RAW and Time-lapse retained. Video export tools installed separately. See release notes and third-party sources."
   },
-  "signature": "XD0WcFhiWPlKw3Sd4Pu4yaAdL31UOPyBs8MwSYExtiO1/iB55XxijkcNai+vahXuzL8A9O3nO77LsS1r1bc2Cw=="
+  "signature": "SKZcwocDRE3Nevau62XDp4sU8bJnGmp/iV5iHFcvsISoQp0D5PCYjMBJEla4RKdshrDWqN3SZ6bphMG+vbMoAQ=="
 }
